@@ -36,8 +36,6 @@ This project demonstrates the power of CSS 3D transforms, animations, and creati
 🔗 View Live Demo:  
 **https://anshu-dha.github.io/animated-3d-cube/**
 
-> *(Enable GitHub Pages from repository settings to activate the demo)*
-
 ---
 
 ## 🎯 Purpose of the Project
